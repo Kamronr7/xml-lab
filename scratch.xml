@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<test>
+    <student roll="r1" name="Asha" city="Tashkent"
+             marks="82" email="asha@amity.uz"/>
+
+    <student roll="r1">
+        <name>Asha</name>
+        <city>Tashkent</city>
+        <marks>82</marks>
+        <email>asha@amity.uz</email>
+        <email>asha@example.com</email>
+    </student>
+
+    <rule>marks &lt; 40 &amp; city = "Bukhara"</rule>
+
+    <rule><![CDATA[marks < 40 & city = "Bukhara"]]></rule>
+</test>
