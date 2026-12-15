@@ -1,0 +1,41 @@
+
+class {
+    display: block;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+student {
+    display: block;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+name {
+    font-weight: bold;
+}
+
+city {
+    margin-left: 15px;
+}
+
+marks {
+    color: crimson;
+    margin-left: 15px;
+}
+
+email {
+    margin-left: 15px;
+}
+
+student::before {
+    content: attr(roll) " ";
+}
+
+class::before {
+    content: "Roll - Name - City - Marks - Email";
+    display: block;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
